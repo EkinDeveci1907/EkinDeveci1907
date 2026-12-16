@@ -2,7 +2,7 @@
 
 I measure how secure things on the internet really are, and I build small security tools in Python.
 
-I'm finishing Computer Science at Dalhousie University (December 2026) with the Certificate in Communication Technologies and Cyber Security. I've done two NSERC-funded research terms, one on post-quantum TLS and one on IoT and industrial control systems, plus a co-op at IMP Aerospace & Defence.
+I'm finishing Computer Science at Dalhousie University (December 2026) with the Certificate in Communication Technologies and Cyber Security. I've done two NSERC-funded research terms, one on post-quantum TLS and one using Shodan to study exposed IoT devices and industrial control systems, plus a co-op at IMP Aerospace & Defence.
 
 ## Who in Canada is ready for quantum computers?
 
@@ -22,7 +22,7 @@ All three have tests and run on made-up data, so nothing in them comes from a re
 
 ## Open source
 
-[Pull request #2100](https://github.com/commitizen-tools/commitizen/pull/2100) to commitizen: a config option that lets `cz bump` retry after a failed commit. Open, waiting on review.
+[Pull request #2100](https://github.com/commitizen-tools/commitizen/pull/2100) to commitizen: a config option that lets `cz bump` retry after a failed commit. Approved in review, waiting to be merged.
 
 ## What I use
 
